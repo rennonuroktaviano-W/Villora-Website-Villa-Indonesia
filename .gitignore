@@ -1,0 +1,13 @@
+# Aturan internal, tidak boleh ikut ke GitHub
+Aturan AGENT/
+Aturan Github.txt
+Prompt Explore AI*
+development_activity_checklist.*
+aturan_github.md
+monorepo_project_structure_rules.*
+
+.env
+.env.*
+!.env.example
+.claude/
+node_modules/

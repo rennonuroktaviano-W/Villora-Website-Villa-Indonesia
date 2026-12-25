@@ -1,0 +1,748 @@
+[
+  {
+    "slug": "rimba-tegal",
+    "name": "Villa Rimba Tegal",
+    "area": "Ubud, Gianyar",
+    "province": "Bali",
+    "destination": "Bali",
+    "type": "Tropis",
+    "priceWeekday": 2450000,
+    "priceWeekend": 2950000,
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "buildingArea": 240,
+    "landArea": 600,
+    "description": "Dek kayu dan kolamnya menghadap pepohonan, jadi pagi terasa teduh sampai siang. Tiga kamar terpisah cocok untuk dua keluarga kecil.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Sarapan",
+      "Air panas",
+      "Bathtub"
+    ],
+    "nearby": [
+      "Pusat Ubud, 15 menit",
+      "Tegalalang, 20 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7",
+        "alt": "Kolam tanpa batas di dek kayu"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+        "alt": "Kamar tidur kayu menghadap taman"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+        "alt": "Ruang duduk dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "karang-biru",
+    "name": "Villa Karang Biru",
+    "area": "Uluwatu, Badung",
+    "province": "Bali",
+    "destination": "Bali",
+    "type": "Tepi pantai",
+    "priceWeekday": 7800000,
+    "priceWeekend": 9200000,
+    "guests": 10,
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "buildingArea": 520,
+    "landArea": 1100,
+    "description": "Vila tebing untuk rombongan besar. Area kolam langsung menghadap Samudra Hindia dan paling ramai dipakai saat matahari terbenam.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Sarapan",
+      "Pemandangan laut",
+      "Bathtub",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pantai Padang Padang, 10 menit",
+      "Pura Uluwatu, 15 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1540541338287-41700207dee6",
+        "alt": "Kolam tebing menghadap laut"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+        "alt": "Ruang dalam menghadap kolam"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+        "alt": "Kamar tidur modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+        "alt": "Ruang keluarga terbuka ke teras"
+      }
+    ]
+  },
+  {
+    "slug": "sawah-putih",
+    "name": "Villa Sawah Putih",
+    "area": "Canggu, Badung",
+    "province": "Bali",
+    "destination": "Bali",
+    "type": "Modern",
+    "priceWeekday": 3600000,
+    "priceWeekend": 4300000,
+    "guests": 8,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "buildingArea": 310,
+    "landArea": 450,
+    "description": "Garis bangunannya bersih dengan ruang keluarga yang terbuka penuh ke kolam. Empat kamar tidurnya punya kamar mandi sendiri.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Area barbeku",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pantai Batu Bolong, 8 menit",
+      "Pantai Berawa, 12 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1613977257363-707ba9348227",
+        "alt": "Vila putih dengan kolam panjang"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+        "alt": "Ruang keluarga terbuka ke teras"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+        "alt": "Kamar tidur modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "kemangi-satu",
+    "name": "Villa Kemangi Satu",
+    "area": "Seminyak, Badung",
+    "province": "Bali",
+    "destination": "Bali",
+    "type": "Modern",
+    "priceWeekday": 1850000,
+    "priceWeekend": 2250000,
+    "guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "buildingArea": 160,
+    "landArea": 250,
+    "description": "Vila satu lantai yang ringkas di gang tenang. Pas untuk pasangan atau keluarga kecil yang ingin dekat restoran.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pantai Seminyak, 10 menit",
+      "Jalan Kayu Aya, 5 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf",
+        "alt": "Vila satu lantai dengan kolam renang"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+        "alt": "Ruang duduk dengan tanaman"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+        "alt": "Kamar tidur modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "nyiur-selatan",
+    "name": "Villa Nyiur Selatan",
+    "area": "Kuta, Lombok Tengah",
+    "province": "Nusa Tenggara Barat",
+    "destination": "Lombok",
+    "type": "Tropis",
+    "priceWeekday": 1650000,
+    "priceWeekend": 1950000,
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "buildingArea": 190,
+    "landArea": 700,
+    "description": "Kolamnya dikelilingi kebun kelapa yang luas. Banyak ruang untuk anak bermain dan area barbeku di samping dapur luar.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Parkir mobil",
+      "Sarapan",
+      "Area barbeku",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pantai Kuta Mandalika, 7 menit",
+      "Bukit Merese, 15 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1583037189850-1921ae7c6c22",
+        "alt": "Kolam di taman kelapa"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+        "alt": "Kamar tidur kayu menghadap taman"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+        "alt": "Kamar tidur dengan lampu hangat"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "pasir-gili",
+    "name": "Villa Pasir Gili",
+    "area": "Gili Air, Lombok Utara",
+    "province": "Nusa Tenggara Barat",
+    "destination": "Lombok",
+    "type": "Tepi pantai",
+    "priceWeekday": 1250000,
+    "priceWeekend": 1450000,
+    "guests": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "buildingArea": 60,
+    "landArea": 200,
+    "description": "Rumah pantai kecil untuk dua orang. Pulau ini bebas kendaraan bermotor, jadi suara yang terdengar hanya ombak.",
+    "facilities": [
+      "Wi-Fi",
+      "AC",
+      "Sarapan",
+      "Akses pantai",
+      "Pemandangan laut"
+    ],
+    "nearby": [
+      "Dermaga Gili Air, 10 menit bersepeda",
+      "Titik snorkeling, jalan kaki"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2",
+        "alt": "Rumah pantai di bawah pohon kelapa"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+        "alt": "Kamar tidur kayu menghadap taman"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "bukit-komodo",
+    "name": "Villa Bukit Komodo",
+    "area": "Labuan Bajo, Manggarai Barat",
+    "province": "Nusa Tenggara Timur",
+    "destination": "Labuan Bajo",
+    "type": "Tepi pantai",
+    "priceWeekday": 4200000,
+    "priceWeekend": 4900000,
+    "guests": 8,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "buildingArea": 330,
+    "landArea": 900,
+    "description": "Berada di lereng bukit dengan pandangan ke teluk. Cocok jadi tempat menginap sebelum dan sesudah berlayar ke Komodo.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Sarapan",
+      "Pemandangan laut",
+      "Bathtub",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pelabuhan Labuan Bajo, 15 menit",
+      "Bandara Komodo, 10 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+        "alt": "Vila putih dan palem saat senja"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+        "alt": "Ruang dalam menghadap kolam"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+        "alt": "Kamar tidur modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "marapu",
+    "name": "Villa Marapu",
+    "area": "Kodi, Sumba Barat Daya",
+    "province": "Nusa Tenggara Timur",
+    "destination": "Sumba",
+    "type": "Tepi pantai",
+    "priceWeekday": 5600000,
+    "priceWeekend": 6400000,
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "buildingArea": 280,
+    "landArea": 2000,
+    "description": "Vila terpencil langsung di bibir pantai berombak. Lahan dua ribu meter persegi membuatnya jauh dari tetangga.",
+    "facilities": [
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Sarapan",
+      "Akses pantai",
+      "Pemandangan laut",
+      "Bathtub",
+      "Air panas"
+    ],
+    "nearby": [
+      "Danau Weekuri, 25 menit",
+      "Kampung adat Ratenggaro, 20 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1615571022219-eb45cf7faa9d",
+        "alt": "Vila di pinggir pantai berombak"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+        "alt": "Ruang dalam menghadap kolam"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "alt": "Kamar tidur klasik"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "laut-tenang",
+    "name": "Villa Laut Tenang",
+    "area": "Waisai, Raja Ampat",
+    "province": "Papua Barat Daya",
+    "destination": "Raja Ampat",
+    "type": "Tepi pantai",
+    "priceWeekday": 6900000,
+    "priceWeekend": 7500000,
+    "guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "buildingArea": 120,
+    "landArea": 400,
+    "description": "Berdiri di atas air dengan tangga turun ke laut. Sarapan dan makan siang bisa disiapkan karena warung cukup jauh.",
+    "facilities": [
+      "Wi-Fi",
+      "AC",
+      "Sarapan",
+      "Akses pantai",
+      "Pemandangan laut",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pelabuhan Waisai, 30 menit dengan kapal",
+      "Titik selam, langsung dari dek"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd",
+        "alt": "Vila di atas air laut biru"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+        "alt": "Kamar tidur dengan lampu hangat"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "alt": "Kamar tidur klasik"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "kabut-lembang",
+    "name": "Villa Kabut Lembang",
+    "area": "Lembang, Bandung Barat",
+    "province": "Jawa Barat",
+    "destination": "Bandung",
+    "type": "Pegunungan",
+    "priceWeekday": 1450000,
+    "priceWeekend": 2100000,
+    "guests": 8,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "buildingArea": 260,
+    "landArea": 800,
+    "description": "Vila kayu dan kaca di udara dingin Lembang. Halaman rumputnya cukup untuk api unggun dan barbeku rombongan.",
+    "facilities": [
+      "Wi-Fi",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Area barbeku",
+      "Pemandangan gunung",
+      "Boleh bawa hewan",
+      "Air panas"
+    ],
+    "nearby": [
+      "Tangkuban Parahu, 30 menit",
+      "Pusat Lembang, 10 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "alt": "Vila kayu dan kaca saat senja"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+        "alt": "Ruang keluarga dua lantai"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "alt": "Kamar tidur klasik"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+        "alt": "Ruang keluarga terang"
+      }
+    ]
+  },
+  {
+    "slug": "pinus-dago",
+    "name": "Villa Pinus Dago",
+    "area": "Dago Atas, Bandung",
+    "province": "Jawa Barat",
+    "destination": "Bandung",
+    "type": "Modern",
+    "priceWeekday": 1750000,
+    "priceWeekend": 2400000,
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "buildingArea": 230,
+    "landArea": 380,
+    "description": "Atap miringnya memasukkan cahaya sampai ke ruang tengah. Balkon atas menghadap hutan pinus dan kota di kejauhan.",
+    "facilities": [
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Pemandangan gunung",
+      "Air panas"
+    ],
+    "nearby": [
+      "Tebing Keraton, 20 menit",
+      "Dago Bawah, 25 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+        "alt": "Vila dengan atap miring modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+        "alt": "Ruang keluarga dua lantai"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+        "alt": "Kamar tidur modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "teh-hijau",
+    "name": "Villa Teh Hijau",
+    "area": "Cisarua, Bogor",
+    "province": "Jawa Barat",
+    "destination": "Puncak",
+    "type": "Keluarga",
+    "priceWeekday": 1900000,
+    "priceWeekend": 2900000,
+    "guests": 15,
+    "bedrooms": 6,
+    "bathrooms": 4,
+    "buildingArea": 420,
+    "landArea": 1200,
+    "description": "Rumah besar untuk acara keluarga atau kantor. Ada kolam, dapur luas, dan parkir untuk lima mobil.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Area barbeku",
+      "Pemandangan gunung",
+      "Air panas"
+    ],
+    "nearby": [
+      "Taman Safari, 15 menit",
+      "Kebun teh Gunung Mas, 20 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6",
+        "alt": "Vila keluarga dengan kolam dan palem"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+        "alt": "Ruang keluarga terang"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "alt": "Kamar tidur klasik"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+        "alt": "Ruang keluarga dua lantai"
+      }
+    ]
+  },
+  {
+    "slug": "joglo-menoreh",
+    "name": "Villa Joglo Menoreh",
+    "area": "Borobudur, Magelang",
+    "province": "Jawa Tengah",
+    "destination": "Yogyakarta",
+    "type": "Tradisional",
+    "priceWeekday": 1350000,
+    "priceWeekend": 1650000,
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "buildingArea": 210,
+    "landArea": 900,
+    "description": "Bangunan kayu dengan atap tinggi dan teras lebar. Dekat dengan Borobudur untuk yang mengejar matahari terbit.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Parkir mobil",
+      "Sarapan",
+      "Pemandangan gunung",
+      "Air panas"
+    ],
+    "nearby": [
+      "Candi Borobudur, 10 menit",
+      "Malioboro, 70 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+        "alt": "Bangunan kayu di tepi kolam"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+        "alt": "Kamar tidur kayu menghadap taman"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+        "alt": "Kamar tidur dengan lampu hangat"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  },
+  {
+    "slug": "lereng-panderman",
+    "name": "Villa Lereng Panderman",
+    "area": "Batu, Malang Raya",
+    "province": "Jawa Timur",
+    "destination": "Malang",
+    "type": "Pegunungan",
+    "priceWeekday": 1150000,
+    "priceWeekend": 1650000,
+    "guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "buildingArea": 110,
+    "landArea": 500,
+    "description": "Dek terbukanya menghadap lembah dan pegunungan. Vila kecil yang enak untuk akhir pekan tanpa banyak agenda.",
+    "facilities": [
+      "Wi-Fi",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Pemandangan gunung",
+      "Sarapan",
+      "Boleh bawa hewan",
+      "Air panas"
+    ],
+    "nearby": [
+      "Alun-alun Batu, 12 menit",
+      "Jatim Park 2, 15 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6",
+        "alt": "Tempat tidur di dek menghadap pegunungan"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+        "alt": "Ruang keluarga terang"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "alt": "Kamar tidur klasik"
+      }
+    ]
+  },
+  {
+    "slug": "tepi-samosir",
+    "name": "Villa Tepi Samosir",
+    "area": "Tuktuk, Samosir",
+    "province": "Sumatera Utara",
+    "destination": "Danau Toba",
+    "type": "Pegunungan",
+    "priceWeekday": 980000,
+    "priceWeekend": 1200000,
+    "guests": 5,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "buildingArea": 130,
+    "landArea": 650,
+    "description": "Kabin kayu di antara pepohonan, beberapa langkah dari danau. Ada dermaga kecil untuk berenang dan memancing.",
+    "facilities": [
+      "Wi-Fi",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Area barbeku",
+      "Pemandangan gunung",
+      "Boleh bawa hewan",
+      "Air panas"
+    ],
+    "nearby": [
+      "Dermaga Tuktuk, 5 menit",
+      "Desa Tomok, 10 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1587061949409-02df41d5e562",
+        "alt": "Kabin kayu di tengah hutan"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1439066615861-d1af74d74000",
+        "alt": "Dermaga kayu di danau"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+        "alt": "Ruang keluarga terang"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "alt": "Kamar tidur klasik"
+      }
+    ]
+  },
+  {
+    "slug": "lagoi-senja",
+    "name": "Villa Lagoi Senja",
+    "area": "Lagoi, Bintan",
+    "province": "Kepulauan Riau",
+    "destination": "Bintan",
+    "type": "Keluarga",
+    "priceWeekday": 3200000,
+    "priceWeekend": 3900000,
+    "guests": 12,
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "buildingArea": 450,
+    "landArea": 1000,
+    "description": "Lima kamar tidur mengelilingi kolam panjang. Mudah dijangkau dengan feri dan ramah untuk anak-anak.",
+    "facilities": [
+      "Kolam renang pribadi",
+      "Wi-Fi",
+      "AC",
+      "Dapur lengkap",
+      "Parkir mobil",
+      "Area barbeku",
+      "Sarapan",
+      "Akses pantai",
+      "Bathtub",
+      "Air panas"
+    ],
+    "nearby": [
+      "Pantai Lagoi, 5 menit",
+      "Terminal feri Bandar Bentan Telani, 15 menit"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+        "alt": "Paviliun di ujung kolam malam hari"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+        "alt": "Ruang keluarga terang"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+        "alt": "Kamar tidur modern"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "alt": "Kamar mandi putih dengan tanaman"
+      }
+    ]
+  }
+]
