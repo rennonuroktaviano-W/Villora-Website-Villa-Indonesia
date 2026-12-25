@@ -151,3 +151,40 @@
 - Merombak desain web dan menambahkan villa serta peta 3D interaktif
 
 ---
+
+### Project: Villora
+**Modul/Halaman:** Beranda dan detail villa (`web/`)
+
+**Ringkasan:** Mengganti adegan 3D bergaya permainan dengan adegan realistis. Diperiksa di browser desktop dan ukuran layar HP 375 px, belum dicoba di HP asli.
+
+#### Fixed
+- [x] Memperbaiki klik di teras yang ikut mematikan lampu
+
+#### Add
+- [x] Menambahkan 6 villa 3D berukuran asli dengan bahan foto, perabot, kaca, kolam, dan taman
+- [x] Menambahkan langit foto untuk pagi, sore, dan malam
+- [x] Menambahkan efek 3D pada foto villa di kartu
+- [x] Menambahkan peta Indonesia dari citra satelit dengan relief gunung dan awan
+
+#### UI Update
+- [x] Menyesuaikan teks beranda agar terbaca di atas pemandangan villa
+- [x] Menambahkan penanda saat adegan 3D sedang dimuat
+
+#### Logic Update
+- [x] Menambahkan perhitungan cahaya pantulan villa di `scripts/hitung-cahaya.mjs`
+- [x] Menambahkan penurunan ketajaman otomatis bila komputer lambat
+- [x] Menambahkan 2 tes untuk peta cahaya villa
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Mengubah villa, foto pilihan, dan peta 3D menjadi realistis
+
+---

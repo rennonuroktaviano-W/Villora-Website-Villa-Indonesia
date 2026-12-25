@@ -4,7 +4,7 @@ import type { DayTime, mountVillaScene } from "@/lib/three/villa-scene";
 
 type Props = { type: string; time: DayTime; lamp: boolean; onLamp: () => void; aside?: boolean };
 
-/** Miniatur villa 3D. `aside` menggeser miniatur ke kanan di layar lebar. */
+/** Pemandangan villa 3D. `aside` menggeser villa ke kanan di layar lebar. */
 export function VillaStage({ type, time, lamp, onLamp, aside = false }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const scene = useRef<ReturnType<typeof mountVillaScene> | null>(null);
@@ -20,9 +20,9 @@ export function VillaStage({ type, time, lamp, onLamp, aside = false }: Props) {
       const now = latest.current;
       shownType.current = now.type;
       scene.current = mountVillaScene(host.current, {
-        ...now, onLamp: () => latest.current.onLamp(),
-        offset: aside ? (width) => (width > 900 ? [0.18, -0.045] : [0, 0]) : undefined,
-        fitWidth: aside ? (width) => (width > 900 ? 24 : 13.5) : undefined,
+        ...now, onError: () => setFailed(true), onLamp: () => latest.current.onLamp(),
+        offset: aside ? (width) => (width > 900 ? [0.19, -0.03] : [0, 0]) : undefined,
+        fitWidth: aside ? (width) => (width > 900 ? 30 : 21) : undefined,
       });
     }).catch((error) => { console.warn("Tampilan 3D tidak tersedia:", error); setFailed(true); });
     return () => { cancelled = true; scene.current?.dispose(); scene.current = null; };
@@ -36,7 +36,7 @@ export function VillaStage({ type, time, lamp, onLamp, aside = false }: Props) {
   useEffect(() => { scene.current?.setLamp(lamp); }, [lamp]);
 
   return (
-    <div ref={host} className="stage" role="img" aria-label={`Miniatur 3D villa model ${type.toLowerCase()}`}>
+    <div ref={host} className="stage" role="img" aria-label={`Pemandangan 3D villa model ${type.toLowerCase()}`}>
       {failed && <p className="stage-error">Tampilan 3D tidak didukung browser ini.</p>}
     </div>
   );

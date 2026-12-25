@@ -13,7 +13,7 @@ export type StageOptions = {
   offset?: (width: number, height: number) => [number, number];
 };
 
-/** Kanvas 3D yang bisa diputar dan diklik, dan berhenti merender saat tidak terlihat. */
+/** Kanvas 3D dengan kamera yang bisa diputar mengelilingi objek; hanya isi `root` yang bisa diklik, dan berhenti merender saat tidak terlihat. */
 export function createStage(host: HTMLElement, options: StageOptions) {
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const renderer = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
@@ -27,18 +27,21 @@ export function createStage(host: HTMLElement, options: StageOptions) {
   const scene = new T.Scene();
   const root = new T.Group();
   scene.add(root);
-  const camera = new T.PerspectiveCamera(options.fov, 1, 0.1, 200);
+  const camera = new T.PerspectiveCamera(options.fov, 1, 0.5, 900);
   const target = new T.Vector3(...options.target);
   const direction = new T.Vector3(...options.camera).sub(target);
   const distance = direction.length();
   direction.normalize();
 
   const size = { width: 1, height: 1 };
+  /** Pengali jarak kamera, bisa diubah adegan untuk mendekat. */
+  const view = { near: 1 };
+  let sharpness = Math.min(devicePixelRatio, 1.5);
   let zoom = 1;
   function resize() {
     size.width = host.clientWidth || 1;
     size.height = host.clientHeight || 1;
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+    renderer.setPixelRatio(sharpness);
     renderer.setSize(size.width, size.height, false);
     camera.aspect = size.width / size.height;
     const visible = 2 * distance * Math.tan(T.MathUtils.degToRad(options.fov / 2)) * camera.aspect;
@@ -89,18 +92,43 @@ export function createStage(host: HTMLElement, options: StageOptions) {
 
   const frameListeners: ((dt: number, time: number) => void)[] = [];
   let last = 0;
+  let slow = 0;
+  let counted = 0;
   let time = 0;
+  const eye = new T.Vector3();
+  function aim() {
+    eye.copy(direction).applyAxisAngle(camera.up, -(options.yaw + drag + lookNow));
+    camera.position.copy(target).addScaledVector(eye, distance * zoom * view.near);
+    camera.lookAt(target);
+    camera.updateMatrixWorld();
+  }
+  /** Menurunkan ketajaman gambar sedikit demi sedikit bila komputer kewalahan. */
+  function keepSmooth(dt: number) {
+    counted++;
+    if (dt > 0.034) slow++;
+    if (counted < 45) return;
+    if (slow > 25 && sharpness > 0.75) { sharpness = Math.max(0.75, sharpness * 0.85); resize(); }
+    counted = slow = 0;
+  }
+  let previous = 0;
+  let touched = 0;
+  let skipped = false;
   function frame(now: number) {
-    const dt = Math.min((now - last) / 1000, 0.05);
+    keepSmooth((now - previous) / 1000);
+    previous = now;
+    // Saat tidak disentuh cukup 30 gambar per detik, supaya laptop tidak panas.
+    if (pressed || Math.abs(velocity) > 0.0005) touched = now;
+    skipped = now - touched > 1500 && !skipped && now - last < 25;
+    if (skipped) return;
+    const dt = Math.min((now - last) / 1000, 0.06);
     last = now;
     if (!calm) time += dt;
     if (!pressed) { drag += velocity; velocity *= Math.exp(-dt * 4); }
     if (options.yawLimit) drag = T.MathUtils.clamp(drag, -options.yawLimit, options.yawLimit);
     lookNow += ((calm ? 0 : look) - lookNow) * (1 - Math.exp(-dt * 4));
-    root.rotation.y = options.yaw + drag + lookNow;
+    aim();
     frameListeners.forEach((f) => f(dt, time));
-    camera.position.copy(target).addScaledVector(direction, distance * zoom);
-    camera.lookAt(target);
+    aim();
     renderer.render(scene, camera);
   }
 
@@ -108,13 +136,13 @@ export function createStage(host: HTMLElement, options: StageOptions) {
   const resizer = new ResizeObserver(resize);
   resizer.observe(host);
   const watcher = new IntersectionObserver(([entry]) => {
-    last = performance.now();
+    last = previous = performance.now();
     renderer.setAnimationLoop(entry.isIntersecting ? frame : null);
   });
   watcher.observe(host);
 
   return {
-    calm, scene, root, camera, canvas, target, size,
+    calm, renderer, scene, root, camera, canvas, target, size, view,
     onFrame: (f: (dt: number, time: number) => void) => { frameListeners.push(f); },
     onPick: (f: (hit: T.Intersection | null, kind: "hover" | "click") => void) => { pickListeners.push(f); },
     dispose() {

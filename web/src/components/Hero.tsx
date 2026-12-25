@@ -10,13 +10,12 @@ type Model = { type: string; count: number; from: number };
 
 export function Hero({ models, destinations }: { models: Model[]; destinations: string[] }) {
   const [index, setIndex] = useState(0);
-  const [time, setTime] = useState<DayTime>("pagi");
+  const [time, setTime] = useState<DayTime>("sore");
   const [lamp, setLamp] = useState(true);
   const model = models[index];
   const toggleLamp = () => setLamp((on) => !on);
   return (
     <section className="hero" data-time={time}>
-      <i className="orb" aria-hidden="true" />
       <VillaStage type={model.type} time={time} lamp={lamp} onLamp={toggleLamp} aside />
       <div className="wrap hero-body">
         <div className="hero-copy">
@@ -32,7 +31,7 @@ export function Hero({ models, destinations }: { models: Model[]; destinations: 
           </p>
         </div>
         <div className="hero-side">
-          <p>Geser untuk memutar. Klik kolam, pohon, awan, atau rumahnya.</p>
+          <p>Geser untuk memutar. Klik kolam, pohon, atau rumahnya.</p>
           <SceneControls time={time} onTime={setTime} lamp={lamp} onLamp={toggleLamp} />
         </div>
         <form action="/villa" className="search">

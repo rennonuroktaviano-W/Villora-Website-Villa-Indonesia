@@ -11,7 +11,7 @@ export function IslandMap({ places }: { places: Place[] }) {
   const [active, setActive] = useState(places[0].name);
   const host = useRef<HTMLDivElement>(null);
   const label = useRef<HTMLDivElement>(null);
-  const scene = useRef<ReturnType<typeof mountMapScene> | null>(null);
+  const scene = useRef<Awaited<ReturnType<typeof mountMapScene>> | null>(null);
   const latest = useRef(active);
   const place = places.find((p) => p.name === active)!;
 
@@ -21,13 +21,23 @@ export function IslandMap({ places }: { places: Place[] }) {
       const point = destinationPoints[p.name];
       return point ? [{ name: p.name, lon: point[0], lat: point[1], price: p.from }] : [];
     });
-    if (!pins.length) return;
-    import("@/lib/three/map-scene").then(({ mountMapScene }) => {
+    if (!pins.length || !host.current) return;
+    // Citra satelit baru diunduh saat petanya hampir terlihat.
+    const watcher = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      watcher.disconnect();
+      load();
+    }, { rootMargin: "700px" });
+    watcher.observe(host.current);
+    const load = () => import("@/lib/three/map-scene").then(async ({ mountMapScene }) => {
       if (cancelled || !host.current || !label.current) return;
-      scene.current = mountMapScene(host.current, { pins, active: latest.current, label: label.current, onSelect: setActive });
+      const mounted = await mountMapScene(host.current, { pins, active: latest.current, label: label.current, onSelect: setActive });
+      if (cancelled || !host.current) { mounted.dispose(); return; }
+      scene.current = mounted;
+      mounted.setActive(latest.current);
       host.current.dataset.ready = "";
     }).catch((error) => console.warn("Peta 3D tidak tersedia:", error));
-    return () => { cancelled = true; scene.current?.dispose(); scene.current = null; };
+    return () => { cancelled = true; watcher.disconnect(); scene.current?.dispose(); scene.current = null; };
   }, [places]);
   useEffect(() => { latest.current = active; scene.current?.setActive(active); }, [active]);
 

@@ -12,7 +12,7 @@ export function VillaMiniature({ type }: { type: string }) {
     <section className="miniature" data-time={time}>
       <VillaStage type={type} time={time} lamp={lamp} onLamp={toggleLamp} />
       <div className="miniature-bar">
-        <p>Miniatur model {type.toLowerCase()}. Ilustrasi, bukan bentuk asli villa ini.</p>
+        <p>Gambaran model {type.toLowerCase()}. Ilustrasi, bukan bentuk asli villa ini.</p>
         <SceneControls time={time} onTime={setTime} lamp={lamp} onLamp={toggleLamp} />
       </div>
     </section>
