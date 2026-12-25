@@ -5,14 +5,12 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="wrap">
-        <div>
-          <p className="logo">Villora</p>
-          <p>Tempat melihat dan membandingkan villa di Indonesia.</p>
-        </div>
+        <p className="footer-intro">Tempat melihat dan membandingkan villa di Indonesia.</p>
         <nav aria-label="Destinasi">
           {destinations.map((d) => <Link key={d} href={`/villa?destinasi=${encodeURIComponent(d)}`}>{d}</Link>)}
         </nav>
         {isSampleData && <p className="note">Data villa, harga, dan foto di situs ini masih contoh. Foto dari Unsplash.</p>}
+        <p className="wordmark" aria-hidden="true">Villora</p>
       </div>
     </footer>
   );

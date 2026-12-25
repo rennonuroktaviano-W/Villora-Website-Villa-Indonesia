@@ -110,3 +110,44 @@
 - Menambahkan template dan alat impor data villa asli
 
 ---
+
+### Project: Villora
+**Modul/Halaman:** Desain website dan adegan 3D (`web/`)
+
+**Ringkasan:** Merombak desain semua halaman web dan menambahkan miniatur villa serta peta Indonesia 3D yang interaktif.
+
+#### Fixed
+- [x] Memperbaiki tata letak beranda di HP agar teks tidak menimpa miniatur
+
+#### Add
+- [x] Menambahkan 6 miniatur villa 3D sesuai model villa
+- [x] Menambahkan pilihan suasana pagi, sore, dan malam
+- [x] Menambahkan respons klik pada kolam, pohon, awan, dan lampu rumah
+- [x] Menambahkan putaran miniatur dengan geser
+- [x] Menambahkan peta Indonesia 3D dengan menara harga per destinasi
+- [x] Menambahkan miniatur 3D di halaman detail villa
+
+#### UI Update
+- [x] Mengubah tipografi, warna, dan susunan beranda
+- [x] Mengubah halaman detail dengan foto sampul penuh
+- [x] Mengubah filter katalog menjadi baris di atas hasil
+- [x] Menambahkan efek miring pada kartu villa mengikuti kursor
+- [x] Menyesuaikan tampilan baru untuk HP, tablet, dan laptop
+
+#### Logic Update
+- [x] Menghentikan adegan 3D saat tidak terlihat di layar
+- [x] Menambahkan 2 tes untuk miniatur dan titik destinasi
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [x] Memasang pustaka Three.js
+
+**Commit terkait:**
+- Merombak desain web dan menambahkan villa serta peta 3D interaktif
+
+---
