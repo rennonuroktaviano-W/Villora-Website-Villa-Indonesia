@@ -59,7 +59,8 @@ class CatalogPage extends StatelessWidget {
             child: Text(
               villas.isEmpty
                   ? 'Belum ada villa yang cocok. Coba kata lain.'
-                  : '${villas.length} villa ditemukan. Data masih contoh.',
+                  : '${villas.length} villa ditemukan.'
+                        '${villas.first.photos.first.isSample ? ' Data masih contoh.' : ''}',
             ),
           ),
         ),

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { destinations } from "@/services/villas";
+import { destinations, isSampleData } from "@/services/villas";
 
 export function Footer() {
   return (
@@ -12,7 +12,7 @@ export function Footer() {
         <nav aria-label="Destinasi">
           {destinations.map((d) => <Link key={d} href={`/villa?destinasi=${encodeURIComponent(d)}`}>{d}</Link>)}
         </nav>
-        <p className="note">Data villa, harga, dan foto di situs ini masih contoh. Foto dari Unsplash.</p>
+        {isSampleData && <p className="note">Data villa, harga, dan foto di situs ini masih contoh. Foto dari Unsplash.</p>}
       </div>
     </footer>
   );

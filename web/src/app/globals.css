@@ -73,6 +73,8 @@ summary { font-weight: 600; padding-block: 10px; cursor: pointer; }
 .gallery div:first-child { grid-row: span 2; }
 .gallery div:nth-child(2) { grid-column: span 2; }
 .gallery.n3 div:nth-child(3) { grid-column: span 2; }
+.more-photos { display: flex; gap: 10px; overflow-x: auto; margin-top: 10px; }
+.more-photos div { position: relative; flex: 0 0 min(280px, 70vw); aspect-ratio: 4/3; border-radius: var(--radius); overflow: hidden; background: var(--lagoon-soft); } .more-photos img { object-fit: cover; }
 .detail { display: grid; grid-template-columns: 1fr 360px; gap: clamp(32px, 6vw, 80px); align-items: start; margin-top: 40px; }
 .detail h2 { font-size: 1.5rem; } .detail > div > h2:not(:first-child) { margin: 40px 0 14px; }
 .lead { font-size: 1.1rem; max-width: 62ch; margin: 12px 0 28px; }

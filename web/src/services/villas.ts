@@ -16,6 +16,9 @@ export function getSimilar(villa: Villa, count = 3) {
     .slice(0, count);
 }
 
+/** Data contoh memakai foto Unsplash, data hasil impor memakai foto sendiri. */
+export const isSampleData = villas.some((v) => v.photos[0].src.startsWith("https://"));
+
 const unique = (values: string[]) => [...new Set(values)];
 export const destinations = unique(villas.map((v) => v.destination));
 export const types = unique(villas.map((v) => v.type));

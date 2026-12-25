@@ -73,3 +73,40 @@
 - Menambahkan aplikasi Flutter Villora untuk Android dan iOS
 
 ---
+
+### Project: Villora
+**Modul/Halaman:** Data villa (`data-villa/`, `web/scripts/`)
+
+**Ringkasan:** Menyiapkan template dan alat impor untuk memasukkan data villa asli. Data yang tampil masih contoh.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan template `villa.contoh.csv` dan panduan pengisian
+- [x] Menambahkan perintah `villa:cek` untuk memeriksa data dan foto
+- [x] Menambahkan perintah `villa:impor` untuk mengisi web dan aplikasi sekaligus
+
+#### UI Update
+- [x] Menambahkan deretan foto tambahan di detail villa bila foto lebih dari empat
+- [x] Menyembunyikan keterangan data contoh setelah data asli diimpor
+- [x] Menyembunyikan bagian villa mirip bila tidak ada villa lain
+
+#### Logic Update
+- [x] Mengubah villa pilihan di beranda agar mengikuti data yang diimpor
+- [x] Mengecilkan foto menjadi maksimal 1600 piksel saat impor
+- [x] Menambahkan 4 tes untuk alat impor
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [ ] Alamat foto dari web sudah disiapkan di aplikasi Flutter, belum diuji di HP
+
+**Commit terkait:**
+- Menambahkan template dan alat impor data villa asli
+
+---

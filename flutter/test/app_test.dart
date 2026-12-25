@@ -21,12 +21,13 @@ void main() {
   });
 
   test('data bawaan terbaca dan bisa dicari', () {
-    expect(state.villas, hasLength(16));
-    state.search('samosir');
-    expect(state.results.single.slug, 'tepi-samosir');
+    expect(state.villas, isNotEmpty);
+    final villa = state.villas.last;
+    state.search(villa.name);
+    expect(state.results, contains(villa));
     state.search('');
-    state.selectType('Tradisional');
-    expect(state.results.single.slug, 'joglo-menoreh');
+    state.selectType(villa.type);
+    expect(state.results.every((v) => v.type == villa.type), isTrue);
   });
 
   test('harga akhir pekan dihitung untuk malam Jumat dan Sabtu', () {
@@ -51,7 +52,7 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(VilloraApp(state: state));
-    await tester.tap(find.text('Villa Rimba Tegal'));
+    await tester.tap(find.text(state.villas.first.name));
     await tester.pumpAndSettle();
     expect(find.text('Harga per malam'), findsOneWidget);
     expect(tester.takeException(), isNull);

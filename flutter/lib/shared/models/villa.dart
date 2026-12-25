@@ -1,3 +1,5 @@
+import '../../core/config.dart';
+
 class VillaPhoto {
   VillaPhoto.fromJson(Map<String, dynamic> json)
     : src = json['src'] as String,
@@ -6,7 +8,12 @@ class VillaPhoto {
   final String src;
   final String alt;
 
-  String sized(int width) => '$src?w=$width&q=70&auto=format&fit=crop';
+  bool get isSample => src.startsWith('https://images.unsplash.com');
+
+  /// Foto hasil impor berada di server web, foto contoh di Unsplash.
+  String sized(int width) => src.startsWith('/')
+      ? '$apiUrl$src'
+      : '$src?w=$width&q=70&auto=format&fit=crop';
 }
 
 class Villa {

@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function VillaPage({ params }: Props) {
   const villa = getVilla((await params).slug);
   if (!villa) notFound();
+  const similar = getSimilar(villa);
   const specs = [
     ["Tamu", `Maks. ${villa.guests}`], ["Kamar tidur", villa.bedrooms], ["Kamar mandi", villa.bathrooms],
     ["Luas bangunan", `${villa.buildingArea} m²`], ["Luas tanah", `${villa.landArea} m²`],
@@ -37,11 +38,16 @@ export default async function VillaPage({ params }: Props) {
         <div><h1>{villa.name}</h1><p>{villa.area}, {villa.province}</p></div>
         <FavoriteButton slug={villa.slug} name={villa.name} />
       </div>
-      <div className={`gallery n${villa.photos.length}`}>
-        {villa.photos.map((p, i) => (
+      <div className={`gallery n${Math.min(villa.photos.length, 4)}`}>
+        {villa.photos.slice(0, 4).map((p, i) => (
           <div key={p.src}><Image src={p.src} alt={p.alt} fill preload={i === 0} sizes={i ? "(max-width:640px) 80vw, 400px" : "(max-width:640px) 80vw, 800px"} /></div>
         ))}
       </div>
+      {villa.photos.length > 4 && (
+        <div className="more-photos" tabIndex={0} role="region" aria-label="Foto lainnya">
+          {villa.photos.slice(4).map((p) => <div key={p.src}><Image src={p.src} alt={p.alt} fill sizes="280px" /></div>)}
+        </div>
+      )}
       <div className="detail">
         <div>
           <h2>Villa {villa.type.toLowerCase()}</h2>
@@ -54,10 +60,12 @@ export default async function VillaPage({ params }: Props) {
         </div>
         <StayEstimate villa={villa} />
       </div>
-      <section className="similar">
-        <h2>Villa lain yang mirip</h2>
-        <div className="grid">{getSimilar(villa).map((v) => <VillaCard key={v.slug} villa={v} />)}</div>
-      </section>
+      {similar.length > 0 && (
+        <section className="similar">
+          <h2>Villa lain yang mirip</h2>
+          <div className="grid">{similar.map((v) => <VillaCard key={v.slug} villa={v} />)}</div>
+        </section>
+      )}
     </div>
   );
 }

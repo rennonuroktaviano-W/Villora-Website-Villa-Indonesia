@@ -9,6 +9,7 @@ Data villa, harga, dan foto saat ini masih contoh.
 | --- | --- |
 | `web/` | Website, Next.js 16 + TypeScript (App Router) |
 | `flutter/` | Aplikasi mobile Android dan iOS, Flutter + Dart |
+| `data-villa/` | Template dan panduan mengisi data villa |
 | `docs/` | Dokumentasi teknis |
 
 ## Kebutuhan

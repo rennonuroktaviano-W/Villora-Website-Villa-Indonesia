@@ -11,3 +11,7 @@ monorepo_project_structure_rules.*
 !.env.example
 .claude/
 node_modules/
+
+# Bahan mentah villa, hasil impornya yang masuk ke GitHub
+data-villa/villa.csv
+data-villa/foto/

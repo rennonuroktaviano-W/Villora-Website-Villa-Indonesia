@@ -10,12 +10,11 @@ Belum ada database. Saat backend tersedia, ganti isi `services/villas.ts` di web
 
 ## Menambah villa
 
-1. Tambahkan data di `web/src/data/villas.json`.
-2. Salin file itu ke `flutter/assets/data/villas.json`.
-3. Jalankan `npm test` di `web/`.
+Ikuti [panduan data villa](../data-villa/PANDUAN.md). Alat impor memeriksa data, mengecilkan foto ke
+`web/public/foto-villa/`, dan menulis file JSON untuk web dan Flutter sekaligus.
 
-Foto memakai URL Unsplash. Untuk sumber lain, sesuaikan `web/src/lib/unsplash-loader.ts`
-dan `VillaPhoto.sized` di Flutter.
+Foto hasil impor disajikan oleh web, jadi aplikasi Flutter perlu `API_URL` untuk menampilkannya.
+Tanpa itu, aplikasi menampilkan gambar pengganti.
 
 ## Harga
 

@@ -15,8 +15,9 @@ const TYPE_NOTES: Record<string, string> = {
 
 export default function Home() {
   const villas = getVillas();
-  const featured = ["karang-biru", "kabut-lembang", "laut-tenang", "rimba-tegal", "tepi-samosir", "bukit-komodo"]
-    .flatMap((slug) => villas.find((v) => v.slug === slug) ?? []);
+  // Satu villa per destinasi lebih dulu, sisanya mengikuti urutan data.
+  const first = villas.filter((v, i) => villas.findIndex((x) => x.destination === v.destination) === i);
+  const featured = [...new Set([...first, ...villas])].slice(0, 6);
   return (
     <>
       <section className="hero">
