@@ -1,0 +1,75 @@
+# DEVELOPMENT ACTIVITY LOG
+
+## 25 Desember 2026
+
+### Project: Villora
+**Modul/Halaman:** Website (`web/`)
+
+**Ringkasan:** Membuat website katalog villa Indonesia dengan 16 villa contoh.
+
+#### Fixed
+- [x] Memperbaiki foto yang lambat tampil dengan mengambil ukuran kecil langsung dari Unsplash
+- [x] Memperbaiki kolom pencarian agar teks tidak hilang saat mengetik
+- [x] Memperbaiki kontras judul di foto beranda
+
+#### Add
+- [x] Menambahkan beranda dengan pencarian, villa pilihan, harga per destinasi, dan model villa
+- [x] Menambahkan halaman semua villa dengan filter dan urutan yang tersimpan di URL
+- [x] Menambahkan halaman detail villa dengan galeri, fasilitas, dan villa mirip
+- [x] Menambahkan halaman favorit yang tersimpan di browser
+- [x] Menambahkan halaman tidak ditemukan, sitemap, dan robots
+
+#### UI Update
+- [x] Menyesuaikan tampilan untuk layar desktop dan HP
+
+#### Logic Update
+- [x] Menambahkan perhitungan estimasi menginap dengan harga hari biasa dan akhir pekan
+- [x] Menambahkan 6 tes untuk harga, filter, dan data
+
+#### Backend Update
+- [x] Menambahkan `GET /api/villas` untuk dibaca aplikasi mobile
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menambahkan website Villora dengan katalog, detail, dan favorit villa
+
+---
+
+### Project: Villora
+**Modul/Halaman:** Aplikasi mobile (`flutter/`)
+
+**Ringkasan:** Membuat aplikasi Flutter. APK debug berhasil dibangun, tetapi belum dicoba di HP. Build iOS belum diperiksa karena butuh macOS.
+
+#### Fixed
+- [x] Memperbaiki build Android yang gagal karena cache Kotlin beda drive di Windows
+
+#### Add
+- [x] Menambahkan halaman cari dengan pilihan model villa
+- [x] Menambahkan halaman detail dengan galeri dan pilihan tanggal
+- [x] Menambahkan halaman favorit yang tersimpan di perangkat
+
+#### UI Update
+- [x] Menambahkan tema warna Villora
+
+#### Logic Update
+- [x] Menambahkan perhitungan estimasi menginap yang aturannya sama dengan web
+- [x] Menambahkan 4 tes untuk data, harga, favorit, dan pembukaan halaman detail
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [ ] Pengambilan data dari API web sudah ditulis, belum diuji dari aplikasi
+
+**Commit terkait:**
+- Menambahkan aplikasi Flutter Villora untuk Android dan iOS
+
+---
